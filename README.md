@@ -32,4 +32,4 @@ Building open, modular and intelligent infrastructure systems that combine perfo
 
 ---
 
-**Senegal Technologies Consortium | PARNO Engineering**
+PARNO Engineering**
